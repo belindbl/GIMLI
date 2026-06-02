@@ -11,3 +11,6 @@ AILiveSim/
 .venv/
 Config/
 project_course*
+pycache/
+*.pyc
+__pycache__/

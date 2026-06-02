@@ -101,7 +101,8 @@ def visualize_clusters(points, labels, save_image=False):
 
 def main():
     # Read data from file
-    base_path = r"E:\AILiveSim_1_9_7\SensorData\pcl"
+    home_path = os.path.expanduser("~")
+    base_path = os.path.join(home_path, "GIMLI", "data", "pcl")
     file_path = os.path.join(base_path, "pcl0.pcd")
     points = read_point_cloud_data(file_path)
     

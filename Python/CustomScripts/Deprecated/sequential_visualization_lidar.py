@@ -11,10 +11,11 @@ def visualize_sequence():
     # Get render options
     opt = vis.get_render_option()
     opt.background_color = (255, 255, 255)
-    opt.point_size = 10
+    opt.point_size = 5
     
     # Base path
-    base_path = r"E:\AILiveSim_1_9_7\SensorData\pcl"
+    home_dir = os.path.expanduser("~")
+    base_path = os.path.join(home_dir, "GIMLI", "data", "pcl")
 
     # Add first point cloud to initialize
     first_pcd = o3d.io.read_point_cloud(os.path.join(base_path, "pcl0.pcd"))
